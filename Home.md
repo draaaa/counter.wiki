@@ -1,0 +1,1 @@
+This wiki will provide any documentation/information that may be necessary or helpful to know in regards to the counter program.
